@@ -1,0 +1,52 @@
+.contenedor {
+    width: 100%;
+    height: 10010%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    
+
+}
+.header {
+    width: 100%;
+    height: 100%;
+    grid-area: header;
+}
+.caja{
+    gap: 10px;
+    width: 100%;
+    
+    display: flex;
+    flex-direction: column;
+    
+    align-items: center;
+    background-color: whitesmoke;
+}
+.footer {
+    text-align: center;
+    width: 100%;
+    height: 100px;
+    gap: 10px;
+    
+}
+p {
+    margin: 70px;
+    text-align: center;
+    font-size: 18px;
+} 
+.imag{
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: space-evenly;
+}
+.texto{
+    margin: 2px;
+    font-size: 14px;
+}
+.text{
+    text-align: justify;
+    margin: 0%
+    
+}
